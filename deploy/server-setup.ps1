@@ -9,7 +9,11 @@ New-Item -ItemType Directory -Force -Path "$Dir\site" | Out-Null
 @'
 $ErrorActionPreference = 'Stop'
 $Dir = 'C:\apps\whiskify'; $Repo = 'Cheshirethebot/whiskify'
-$sha = (Invoke-RestMethod -UseBasicParsing -Headers @{ 'User-Agent' = 'whiskify-pull' } "https://api.github.com/repos/$Repo/commits/main").sha
+# git smart-HTTP ref list: not subject to the GitHub API's 60 requests/hour limit
+$r = Invoke-WebRequest -UseBasicParsing -Headers @{ 'User-Agent' = 'whiskify-pull' } "https://github.com/$Repo.git/info/refs?service=git-upload-pack"
+$c = $r.Content; if ($c -is [byte[]]) { $c = [Text.Encoding]::ASCII.GetString($c) }
+$sha = [regex]::Match($c, '([0-9a-f]{40}) refs/heads/main').Groups[1].Value
+if (-not $sha) { throw 'could not read the main commit' }
 if ((Test-Path "$Dir\last.txt") -and ((Get-Content "$Dir\last.txt") -eq $sha)) { exit 0 }
 $zip = "$Dir\main.zip"; $tmp = "$Dir\tmp"
 Invoke-WebRequest -UseBasicParsing "https://codeload.github.com/$Repo/zip/$sha" -OutFile $zip
