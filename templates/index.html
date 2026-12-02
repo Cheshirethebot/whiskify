@@ -11,7 +11,7 @@
       <a class="btn btn-primary" href="{{ site.amazon }}" rel="noopener" target="_blank">Shop on Amazon</a>
       <a class="btn btn-ghost" href="{{ u('recipes/') }}">See the recipes</a>
     </div>
-    <div class="facts"><span>8 ingredients</span><span>{{ recipes|length }} recipes</span><span>Ready in 1–10 days</span></div>
+    <div class="facts">{% if site.amazon_review_count %}<span><a class="rating-link" href="{{ site.amazon_reviews }}" rel="noopener" target="_blank">{% if site.amazon_rating %}<b class="stars-sm">★★★★★</b> {{ site.amazon_rating }} · {% endif %}{{ site.amazon_review_count }} Amazon ratings</a></span>{% endif %}<span>8 ingredients</span><span>{{ recipes|length }} recipes</span><span>Ready in 1–10 days</span></div>
   </div>
 </section>
 
@@ -106,6 +106,7 @@
       <p class="label">Amazon reviews</p>
       <h2>What customers say</h2>
       <div class="rule"><i></i></div>
+      {% if site.amazon_review_count %}<div class="rating-badge">{% if site.amazon_rating %}<span class="big">{{ site.amazon_rating }}</span><span class="stars-lg" aria-label="{{ site.amazon_rating }} out of 5 stars">★★★★★</span>{% endif %}<span>{{ site.amazon_review_count }} ratings on Amazon</span></div>{% endif %}
       <p>Highlights from recent customer reviews of the kit on Amazon.</p>
     </div>
     <div class="rev-grid">

@@ -3,5 +3,7 @@
   "amazon": "https://www.amazon.com/dp/B0F24F17YC",
   "noindex": false,
   "contact_endpoint": "https://n8n.thelogivault.com/webhook/whiskify/contact",
-  "amazon_reviews": "https://www.amazon.com/product-reviews/B0F24F17YC"
+  "amazon_reviews": "https://www.amazon.com/product-reviews/B0F24F17YC",
+  "amazon_rating": null,
+  "amazon_review_count": "120+"
 }

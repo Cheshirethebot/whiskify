@@ -339,3 +339,8 @@ section{padding:clamp(48px,8vw,104px) 0}
 .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--copper-700);opacity:.85;z-index:0}
 .bar span,.bar b{position:relative;z-index:1}
 .topics .small{font-size:.8rem;color:rgba(236,227,208,.7);margin:12px 0 0}
+.rating-link{text-decoration:none;color:var(--cream)}.rating-link:hover{text-decoration:underline}
+.stars-sm{color:#E8B04A;letter-spacing:1px;font-weight:400}
+.rating-badge{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;background:var(--teal);color:var(--cream);padding:12px 20px;border-radius:99px;margin:4px 0 16px;font-weight:500}
+.rating-badge .big{font:400 1.8rem/1 var(--display)}
+.stars-lg{color:#E8B04A;font-size:1.25rem;letter-spacing:2px}
