@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="dark page-hero hero-img">
+  <img class="bg" src="{{ u('assets/img/life-flatlay-1400.webp') }}" srcset="{{ u('assets/img/life-flatlay-800.webp') }} 800w, {{ u('assets/img/life-flatlay-1400.webp') }} 1400w" sizes="100vw" alt="">
+  <div class="wrap">
+    <p class="label">The eight ingredients</p>
+    <h1>Know your flavors</h1>
+    <p class="lede">What each jar does to a whiskey, how strong it is, and what it pairs with. Use it to follow a recipe with confidence, or to invent your own blend.</p>
+  </div>
+</section>
+<section class="darker" style="padding-top:16px">
+  <div class="wrap">
+    {% for i in ingredients %}
+    <article class="flavor" id="{{ i.slug }}">
+      <img src="{{ u('assets/img/jar-' ~ i.slug ~ '.webp') }}" alt="{{ i.name }} in its jar" width="180" height="180" loading="lazy">
+      <div>
+        <h2>{{ i.name }}</h2>
+        <div class="notes"><span class="tag str">{{ i.strength }}</span>{% for n in i.notes %}<span class="tag">{{ n }}</span>{% endfor %}</div>
+        <p>{{ i.summary }} {{ i.detail }}</p>
+        <p class="used">Pairs well with {% for p in i.pairs %}<a href="#{{ p }}">{{ ing[p].short|lower }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.
+        {% if i.used %}Used in {% for r in i.used %}<a href="{{ u('recipes/' ~ r.slug ~ '/') }}">{{ r.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.{% endif %}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="light">
+  <div class="wrap narrow" style="text-align:center">
+    <h2>Making your own blend?</h2>
+    <p>Start with one wood (about 4 g per full bottle) and one accent (2–3 g). Taste daily. Cinnamon works fastest, gentle woods can go longest. Note what you did on a bottle tag.</p>
+    <a class="btn btn-primary" href="{{ u('recipes/') }}">Or pick a recipe</a>
+  </div>
+</section>
+{% endblock %}

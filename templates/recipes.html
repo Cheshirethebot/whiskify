@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="dark page-hero hero-img">
+  <img class="bg" src="{{ u('assets/img/life-fireside-1400.webp') }}" srcset="{{ u('assets/img/life-fireside-800.webp') }} 800w, {{ u('assets/img/life-fireside-1400.webp') }} 1400w" sizes="100vw" alt="">
+  <div class="wrap">
+    <p class="label">Infusion recipes</p>
+    <h1>Pick a recipe. Fill. Wait. Taste.</h1>
+    <p class="lede">The {{ recipes|selectattr('in_guide')|list|length }} from your kit's guide plus new ones. Each is for one full bottle (700 ml). Put the ingredients in the infuser, add whiskey, and taste from the first day shown. Then mix the cocktail, or just sip it.</p>
+  </div>
+</section>
+<section class="light" style="padding-top:0">
+  <div class="wrap" id="recipe-hub">
+    <div class="picker">
+      <h2>What's left in your kit?</h2>
+      <p class="hint">Tap the jars you still have. We'll show the recipes you can make.</p>
+      <div class="chips" role="group" aria-label="Ingredients you have">
+        {% for i in ingredients %}<button class="chip" type="button" aria-pressed="false" data-have="{{ i.slug }}"><img src="{{ u('assets/img/jar-' ~ i.slug ~ '.webp') }}" alt="" width="30" height="30">{{ i.short }}</button>{% endfor %}
+      </div>
+      <div class="row">
+        <div>
+          <span class="label">Flavor</span>
+          <div class="chips" role="group" aria-label="Flavor">
+            {% for f in flavors %}<button class="chip plain" type="button" aria-pressed="false" data-flavor="{{ f }}">{{ f|capitalize }}</button>{% endfor %}
+          </div>
+        </div>
+        <div>
+          <span class="label">Time</span>
+          <div class="chips" role="group" aria-label="Infusion time">
+            <button class="chip plain" type="button" aria-pressed="false" data-time="quick">Up to 5 days</button>
+            <button class="chip plain" type="button" aria-pressed="false" data-time="slow">Up to 10 days</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="results-bar">
+      <p id="result-count" aria-live="polite">All {{ recipes|length }} recipes</p>
+      <button class="linkbtn" id="reset-filters" type="button" hidden>Clear filters</button>
+    </div>
+    <div class="cards">
+      {% for r in recipes %}{% include "_card.html" %}{% endfor %}
+    </div>
+    <p class="empty" id="no-results" hidden>No recipe uses only those jars. Try adding one more, or <a href="{{ u('flavors/') }}">see what pairs well</a> and make your own blend.</p>
+  </div>
+</section>
+<section class="paper">
+  <div class="wrap split">
+    <div>
+      <p class="label">First time?</p>
+      <h2>Quick start</h2>
+      <div class="rule left"><i></i></div>
+      <ol class="method">
+        <li>Take the steel infuser off the base of the bottle.</li>
+        <li>Add the ingredients of one recipe and attach it back firmly.</li>
+        <li>Fill the bottle with whiskey using the funnel. Close with the stopper.</li>
+        <li>Taste a little each day from the first day in the recipe. When you like it, remove the infuser.</li>
+        <li>Write the date and ingredients on a bottle tag, so you can repeat a good batch.</li>
+      </ol>
+      <a class="btn btn-ghost" href="{{ u('how-it-works/') }}">Full guide and FAQ</a>
+    </div>
+    <div class="media"><img src="{{ u('assets/img/infuser-1400.webp') }}" srcset="{{ u('assets/img/infuser-800.webp') }} 800w, {{ u('assets/img/infuser-1400.webp') }} 1400w" sizes="(max-width:860px) 100vw, 560px" alt="Hands attaching the steel infuser to the base of the Whiskify decanter, with a jar of cherry wood chips" width="1400" height="933" loading="lazy"></div>
+  </div>
+</section>
+{% endblock %}

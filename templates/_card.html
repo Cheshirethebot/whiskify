@@ -1,0 +1,9 @@
+<a class="card" href="{{ u('recipes/' ~ r.slug ~ '/') }}" data-ing="{{ r.ing_slugs|join(' ') }}" data-flavors="{{ r.flavors|join(' ') }}" data-max="{{ r.days[1] }}">
+  {% if r.photo %}<div class="photo"><img src="{{ u('assets/img/cocktails/' ~ r.slug ~ '-480.webp') }}" alt="{{ r.name }} cocktail" width="480" height="600" loading="lazy"><div class="stack mini">{% for s, g in r.infusion %}<img src="{{ u('assets/img/jar-' ~ s ~ '.webp') }}" alt="" width="40" height="40" loading="lazy">{% endfor %}</div></div>
+  {% else %}<div class="top"><div class="stack">{% for s, g in r.infusion %}<img src="{{ u('assets/img/jar-' ~ s ~ '.webp') }}" alt="" width="76" height="76" loading="lazy">{% endfor %}</div></div>{% endif %}
+  <div class="body">
+    <h3>{{ r.name }}</h3>
+    <p class="ing">{{ r.ing_names|join(' · ') }}</p>
+    <div class="meta">{% if not r.in_guide %}<span class="tag new">New</span>{% endif %}<span class="tag time">{{ r.days[0] }}–{{ r.days[1] }} days</span>{% for f in r.flavors %}<span class="tag">{{ f }}</span>{% endfor %}</div>
+  </div>
+</a>

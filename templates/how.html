@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="dark page-hero">
+  <div class="wrap">
+    <p class="label">How it works</p>
+    <h1>From plain bottle to your own blend</h1>
+    <p class="lede">The infuser sits in the base of the decanter, so the ingredients steep in the whiskey without floating around the bottle. Here's the whole process.</p>
+  </div>
+</section>
+<section class="light">
+  <div class="wrap split">
+    <div>
+      <ol class="method" style="font-size:1.08rem">
+        <li><strong>Pick a recipe</strong> or a blend of your own.</li>
+        <li><strong>Fill the infuser.</strong> Take it off the base of the bottle, add the ingredients and attach it back firmly.</li>
+        <li><strong>Add whiskey.</strong> Use the funnel to fill the bottle and close it with the stopper.</li>
+        <li><strong>Wait and taste.</strong> Keep the bottle at room temperature, out of direct sun. Taste a little each day from the first day in the recipe.</li>
+        <li><strong>Remove the infuser</strong> when you like the taste. The flavor stops developing once the ingredients are out.</li>
+        <li><strong>Label it.</strong> Write the date, ingredients and notes on a bottle tag.</li>
+      </ol>
+    </div>
+    <div class="media"><video class="vid" autoplay muted loop playsinline preload="metadata" poster="{{ u('assets/img/demo-poster.webp') }}" width="1280" height="720" aria-label="Filling the infuser, attaching it to the decanter and pouring the whiskey"><source src="{{ u('assets/video/whiskify-demo-720.mp4') }}" type="video/mp4"></video></div>
+  </div>
+</section>
+<section class="dark">
+  <div class="wrap">
+    <div class="section-head"><p class="label">Tips</p><h2>Getting it right</h2><div class="rule"><i></i></div></div>
+    <ol class="steps">
+      <li><h3>Choose a smooth base</h3><p>A mid-priced bourbon or blended whiskey works best. Save your rare bottles for drinking neat.</p></li>
+      <li><h3>Taste early</h3><p>Flavor builds fast in the first days. It's easy to go longer, impossible to go back.</p></li>
+      <li><h3>Go easy on spice</h3><p>Cinnamon is the strongest jar. Recipes with it are ready in 1–5 days.</p></li>
+      <li><h3>Rinse after use</h3><p>Rinse the infuser and bottle with warm water and let them dry fully before the next batch.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="paper" id="faq">
+  <div class="wrap narrow faq">
+    <div class="section-head"><p class="label">Questions</p><h2>FAQ</h2></div>
+    <details><summary>Which whiskey should I use?</summary><p>Any whiskey you enjoy. Bourbon is the most forgiving: its sweetness suits fruit, wood and spice. Rye gives a spicier result, blended Scotch a lighter one. Each recipe suggests a base.</p></details>
+    <details><summary>How long should I infuse?</summary><p>Each recipe gives a range, from 1 to 10 days. Start tasting on the first day of the range and stop when you like it. Spice works fastest, gentle woods slowest.</p></details>
+    <details><summary>Can I leave the infuser in after it's ready?</summary><p>Better not. The ingredients keep releasing flavor and tannin, which can make the whiskey bitter or dry. Remove the infuser once the taste is right.</p></details>
+    <details><summary>Can I infuse less than a full bottle?</summary><p>Yes. On every recipe page you can switch to a half bottle and the grams halve with it.</p></details>
+    <details><summary>Are cherry stones safe to use?</summary><p>Use them whole and only in the amounts in the recipes. Never crack, crush or grind them.</p></details>
+    <details><summary>Something missing or broken in my kit?</summary><p>Sorry about that. <a href="{{ u('contact/') }}">Send us a message</a> with your Amazon order number and we'll make it right.</p></details>
+    <details><summary>Does the kit include whiskey?</summary><p>No. The kit has the decanter, infuser, eight ingredients, funnel, guide and tags. You add the whiskey.</p></details>
+  </div>
+</section>
+{% endblock %}

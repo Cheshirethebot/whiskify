@@ -1,0 +1,19 @@
+{
+  "source": "Amazon Customer Feedback API (review insights), ASIN B0F24F17YC, reviews 27 May - 27 Nov 2026",
+  "url_note": "Snippets are verbatim fragments of Amazon customer reviews as returned by Amazon.",
+  "topics": [
+    {"topic": "Gift-worthy", "share": 50},
+    {"topic": "Overall quality", "share": 25},
+    {"topic": "Presentation and design", "share": 8},
+    {"topic": "Easy to set up", "share": 8},
+    {"topic": "Worth the price", "share": 8}
+  ],
+  "quotes": [
+    {"text": "Beautiful Gift Set With a Classy, Personal Touch", "topic": "Gift"},
+    {"text": "Such a fun and unique gift", "topic": "Gift"},
+    {"text": "The quality of the bottle is very nice", "topic": "Quality"},
+    {"text": "The presentation is excellent", "topic": "Design"},
+    {"text": "setup make it easy to use", "topic": "Setup"},
+    {"text": "Great Gift for the Whiskey Lover", "topic": "Gift"}
+  ]
+}

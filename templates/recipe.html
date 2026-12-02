@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block head %}
+<script type="application/ld+json">{{ schema|safe }}</script>
+{% endblock %}
+{% block main %}
+<div id="recipe">
+<section class="dark page-hero recipe-hero">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('recipes/') }}">Recipes</a> / {{ r.name }}</nav>
+      <h1>{{ r.name }}</h1>
+      <p class="lede">{{ r.intro }}</p>
+      <div class="meta"><span class="tag time">{{ r.days[0] }}–{{ r.days[1] }} days</span>{% for f in r.flavors %}<span class="tag">{{ f }}</span>{% endfor %}<span class="tag">{{ r.serve_name }}</span></div>
+      <p class="src">{% if r.in_guide %}This recipe is also in the infusion guide in your kit.{% else %}New online recipe: not in the printed guide.{% endif %}</p>
+    </div>
+    {% if r.photo %}<figure class="hero-photo"><img src="{{ u('assets/img/cocktails/' ~ r.slug ~ '-800.webp') }}" srcset="{{ u('assets/img/cocktails/' ~ r.slug ~ '-480.webp') }} 480w, {{ u('assets/img/cocktails/' ~ r.slug ~ '-800.webp') }} 800w" sizes="(max-width:760px) 90vw, 420px" alt="{{ r.name }}: {{ r.garnish|lower }}" width="800" height="1000"><div class="stack mini">{% for s, g in r.infusion %}<img src="{{ u('assets/img/jar-' ~ s ~ '.webp') }}" alt="{{ ing[s].name }}" width="56" height="56">{% endfor %}</div></figure>
+    {% else %}<div class="stack">{% for s, g in r.infusion %}<img src="{{ u('assets/img/jar-' ~ s ~ '.webp') }}" alt="{{ ing[s].name }}" width="150" height="150">{% endfor %}</div>{% endif %}
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap recipe-body">
+    <article class="panel">
+      <p class="label step">Step 1</p>
+      <h2>Infuse</h2>
+      <div class="seg" role="group" aria-label="Bottle size">
+        <button type="button" data-scale="1" aria-pressed="true">Full bottle · 700 ml</button>
+        <button type="button" data-scale="0.5" aria-pressed="false">Half · 350 ml</button>
+      </div>
+      <ul class="inglist">
+        {% for s, g in r.infusion %}
+        <li><img src="{{ u('assets/img/jar-' ~ s ~ '.webp') }}" alt="" width="48" height="48"><a href="{{ u('flavors/') }}#{{ s }}">{{ ing[s].name }}</a><span class="qty" data-g="{{ g }}">{{ g }} g</span></li>
+        {% endfor %}
+        <li><span class="whiskey-ico" aria-hidden="true">{{ glass('rocks')|safe }}</span>Whiskey · {{ r.base|lower }}<span class="qty" data-whiskey>700 ml</span></li>
+      </ul>
+      <div class="days"><strong>{{ r.days[0] }}–{{ r.days[1] }}</strong><span>days in the bottle, depending on your taste. Start tasting on day {{ r.days[0] }}.</span></div>
+
+      <div class="planner">
+        <label for="start-date">When are you starting?</label>
+        <input type="date" id="start-date">
+        <div class="dates">
+          <div><span class="label">First taste</span><b id="first-taste">Day {{ r.days[0] }}</b></div>
+          <div><span class="label">Remove infuser by</span><b id="ready-by">Day {{ r.days[1] }}</b></div>
+        </div>
+        <button class="btn btn-ghost" type="button" id="add-calendar">Add tasting reminders to my calendar</button>
+      </div>
+
+      <div class="tagcard">
+        <span class="label">Write on your bottle tag</span>
+        <dl>
+          <dt>Date</dt><dd id="tag-date">today's date</dd>
+          <dt>Ingredients</dt><dd>{% for s, g in r.infusion %}{{ g }} g {{ ing[s].short|lower }}{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+          <dt>Notes</dt><dd>{{ r.name }}. Taste on day {{ r.days[0] }}, then daily.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="panel">
+      <p class="label step">Step 2</p>
+      <div class="serve-head">
+        {{ glass(r.glass)|safe }}
+        <div><h2>Serve: {{ r.serve_name }}</h2><p class="muted" style="margin:0">One drink</p></div>
+      </div>
+      <ul class="serve-list">
+        {% for q, what in r.serve %}<li><b>{{ q }}</b><span>{{ what }}</span></li>{% endfor %}
+      </ul>
+      <ol class="method">
+        {% for m in r.method %}<li>{{ m }}</li>{% endfor %}
+      </ol>
+      <p><strong>Garnish:</strong> {{ r.garnish }}</p>
+      <p class="note">Prefer it neat? Pour 2 oz over one large ice cube and let it open up for a minute.</p>
+      <div class="tools noprint">
+        <button class="btn btn-ghost" type="button" id="print-recipe">Print</button>
+        <button class="btn btn-ghost" type="button" id="share-recipe">Share</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="paper related">
+  <div class="wrap">
+    <div class="section-head"><p class="label">Next bottle</p><h2>You might like these</h2></div>
+    <div class="cards">{% for r in related %}{% include "_card.html" %}{% endfor %}</div>
+  </div>
+</section>
+<script type="application/json" id="recipe-data">{{ page_data|safe }}</script>
+</div>
+{% endblock %}

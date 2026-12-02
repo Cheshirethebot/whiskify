@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block main %}
+<a class="qr-strip" href="{{ u('recipes/') }}"><span>Scanned the code in your kit?</span> <b>All {{ recipes|length }} infusion recipes &rarr;</b></a>
+<section class="hero">
+  <img class="bg" src="{{ u('assets/img/hero-craft-1400.webp') }}" srcset="{{ u('assets/img/hero-craft-800.webp') }} 800w, {{ u('assets/img/hero-craft-1400.webp') }} 1400w, {{ u('assets/img/hero-craft-2200.webp') }} 2200w" sizes="100vw" alt="Whiskify infuser spilling oak chips next to jars of orange peel, cherry stones and pecan wood" fetchpriority="high">
+  <div class="wrap">
+    <p class="label">Whiskey infusion kit</p>
+    <h1>Craft a whiskey that's yours</h1>
+    <p class="lede">A decanter with a built-in infuser, eight natural woods, fruits and spices, and recipes to start you off. Add your favorite whiskey, wait a few days, taste.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="{{ site.amazon }}" rel="noopener" target="_blank">Shop on Amazon</a>
+      <a class="btn btn-ghost" href="{{ u('recipes/') }}">See the recipes</a>
+    </div>
+    <div class="facts"><span>8 ingredients</span><span>{{ recipes|length }} recipes</span><span>Ready in 1–10 days</span></div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">How it works</p>
+      <h2>Four steps, no barrel needed</h2>
+      <div class="rule"><i></i></div>
+    </div>
+    <ol class="steps">
+      <li><h3>Fill the infuser</h3><p>Pick a recipe and put its woods, fruit or spice in the steel infuser.</p></li>
+      <li><h3>Attach and pour</h3><p>Attach the infuser to the bottle and fill it with your favorite whiskey.</p></li>
+      <li><h3>Let it steep</h3><p>At least a day or two. Taste daily: longer means bolder.</p></li>
+      <li><h3>Pour your own</h3><p>Remove the infuser when it tastes right. Sip it neat or mix a cocktail.</p></li>
+    </ol>
+    <p style="text-align:center;margin-top:36px"><a class="btn btn-ghost" href="{{ u('how-it-works/') }}">Full guide and tips</a></p>
+  </div>
+</section>
+
+<section class="darker video-band">
+  <div class="wrap split">
+    <div>
+      <p class="label">Watch</p>
+      <h2>See the kit in action</h2>
+      <div class="rule left"><i></i></div>
+      <p>From choosing your ingredients to the first pour: a quick walkthrough of the decanter, the infuser and the jars.</p>
+      <a class="btn btn-ghost" href="{{ u('recipes/') }}">Then pick a recipe</a>
+    </div>
+    <div class="media"><video class="vid" controls preload="none" playsinline poster="{{ u('assets/img/video-poster.webp') }}" width="1280" height="720"><source src="{{ u('assets/video/whiskify-brand-720.mp4') }}" type="video/mp4">Your browser can't play this video.</video></div>
+  </div>
+</section>
+
+<section class="darker">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Inside the kit</p>
+      <h2>Eight ways to change a whiskey</h2>
+      <p>Woods for depth, fruit for sweetness, spice for warmth. Mix them your way or follow a recipe.</p>
+    </div>
+    <div class="jars">
+      {% for i in ingredients %}
+      <a class="jar" href="{{ u('flavors/') }}#{{ i.slug }}"><img src="{{ u('assets/img/jar-' ~ i.slug ~ '.webp') }}" alt="{{ i.name }} in its jar" width="150" height="150" loading="lazy"><strong>{{ i.short }}</strong><span>{{ i.notes|join(', ') }}</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Recipes</p>
+      <h2>Start with a tried recipe</h2>
+      <p>These four are in every kit's guide, with the infusion and a cocktail for each. There are more online.</p>
+    </div>
+    <div class="cards">
+      {% for r in featured %}{% include "_card.html" %}{% endfor %}
+    </div>
+    <p style="text-align:center;margin-top:36px"><a class="btn btn-primary" href="{{ u('recipes/') }}">All {{ recipes|length }} recipes</a></p>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap split">
+    <div class="media"><img src="{{ u('assets/img/box-open-1000.webp') }}" srcset="{{ u('assets/img/box-open-600.webp') }} 600w, {{ u('assets/img/box-open-1000.webp') }} 1000w, {{ u('assets/img/box-open-1600.webp') }} 1600w" sizes="(max-width:860px) 100vw, 560px" alt="Open Whiskify gift box with the ribbed decanter, eight ingredient jars, funnel, infusion guide and bottle tags" width="1000" height="1000" loading="lazy"></div>
+    <div>
+      <p class="label">What's in the box</p>
+      <h2>Everything but the whiskey</h2>
+      <div class="rule left"><i></i></div>
+      <ul class="ticks">
+        <li>Ribbed glass decanter with the W crest and a wooden stopper</li>
+        <li>Removable stainless steel infuser in the base</li>
+        <li>8 jars: oak, cherry, peach and pecan wood, cherry stones, cinnamon, dried apple, orange peel</li>
+        <li>Funnel for mess-free filling</li>
+        <li>Infusion guide with recipes</li>
+        <li>5 bottle tags to note date, ingredients and tasting notes</li>
+      </ul>
+      <a class="btn btn-primary" href="{{ site.amazon }}" rel="noopener" target="_blank">Shop on Amazon</a>
+    </div>
+  </div>
+</section>
+
+{% if has_img('life-toast') %}
+<section class="photo-band">
+  <img class="bg" src="{{ u('assets/img/life-toast-1400.webp') }}" srcset="{{ u('assets/img/life-toast-800.webp') }} 800w, {{ u('assets/img/life-toast-1400.webp') }} 1400w" sizes="100vw" alt="Two friends clinking glasses of infused whiskey at a home bar">
+  <div class="wrap"><div class="band-card"><p class="label">Made to share</p><h2>Your blend. Your toast.</h2><p>Infuse a bottle on Sunday, pour it for friends on Friday, and tell them exactly what's in it.</p><a class="btn btn-primary" href="{{ u('recipes/') }}">Find your first recipe</a></div></div>
+</section>
+{% endif %}
+<section class="light reviews" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Amazon reviews</p>
+      <h2>What customers say</h2>
+      <div class="rule"><i></i></div>
+      <p>Highlights from recent customer reviews of the kit on Amazon.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="quotes">
+        {% for q in reviews.quotes %}
+        <figure class="quote"><blockquote>&ldquo;{{ q.text }}&rdquo;</blockquote><figcaption>Amazon customer review</figcaption></figure>
+        {% endfor %}
+      </div>
+      <aside class="topics">
+        <h3>What reviews mention most</h3>
+        {% for t in reviews.topics %}
+        <div class="bar"><span>{{ t.topic }}</span><b>{{ t.share }}%</b><i style="width:{{ t.share }}%"></i></div>
+        {% endfor %}
+        <p class="muted small">Share of Amazon reviews from the last 6 months that mention each topic. Source: Amazon review insights.</p>
+      </aside>
+    </div>
+    <div class="btn-row" style="justify-content:center;margin-top:32px">
+      <a class="btn btn-primary" href="{{ site.amazon_reviews }}" rel="noopener" target="_blank">Read all reviews on Amazon</a>
+      <a class="btn btn-ghost" href="{{ u('contact/') }}?topic=review">Share your experience</a>
+    </div>
+  </div>
+</section>
+
+<section class="paper about-band">
+  <div class="wrap split rev">
+    <div class="media"><img src="{{ u('assets/img/life-flatlay-1400.webp') }}" srcset="{{ u('assets/img/life-flatlay-800.webp') }} 800w, {{ u('assets/img/life-flatlay-1400.webp') }} 1400w" sizes="(max-width:860px) 100vw, 600px" alt="Oak, cherry, peach and pecan wood chips, cinnamon, dried apple, orange peel and cherry stones laid out on slate" width="1400" height="788"></div>
+    <div>
+      <p class="label">About Whiskify</p>
+      <h2>Small kit, big character</h2>
+      <div class="rule left"><i></i></div>
+      <p>Whiskify started with a simple idea: a barrel shouldn't be the only place a whiskey gets its character. We put the woods, fruits and spices that shape great whiskey into one kit, with a decanter that does the infusing for you.</p>
+      <p>We're a small American brand. We choose every ingredient, write and test every recipe, and answer every message ourselves.</p>
+      <a class="btn btn-ghost" href="{{ u('about/') }}">Our story</a>
+    </div>
+  </div>
+</section>
+
+<section class="dark gift{% if has_img('life-gift') %} with-photo{% endif %}">
+  {% if has_img('life-gift') %}<img class="bg" src="{{ u('assets/img/life-gift-1400.webp') }}" srcset="{{ u('assets/img/life-gift-800.webp') }} 800w, {{ u('assets/img/life-gift-1400.webp') }} 1400w" sizes="100vw" alt="">{% endif %}
+  <div class="wrap narrow">
+    <div class="badge">{{ svg('badge')|safe }}</div>
+    <h2>A gift they'll actually use</h2>
+    <p>Packed in a book-style gift box, ready to give for birthdays, Father's Day, Christmas or a wedding. They get the kit, the ritual, and a bottle that's theirs alone.</p>
+    <div class="btn-row" style="justify-content:center;margin-top:24px">
+      <a class="btn btn-primary" href="{{ site.amazon }}" rel="noopener" target="_blank">Shop on Amazon</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

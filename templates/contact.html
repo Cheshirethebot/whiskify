@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="dark page-hero">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h1>We're here to help</h1>
+    <p class="lede">Questions about your kit, a recipe, an order or gifting? Send us a message and we'll reply by email.</p>
+  </div>
+</section>
+<section class="light" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <form class="panel contact-form" id="contact-form" action="{{ site.contact_endpoint }}" method="post" novalidate>
+      <h2>Send a message</h2>
+      <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required maxlength="80"></div>
+      <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required maxlength="160"><small>We only use it to reply to you.</small></div>
+      <div class="field"><label for="c-topic">What's it about?</label>
+        <select id="c-topic" name="topic">
+          <option>Order or product question</option>
+          <option>Missing or damaged item</option>
+          <option>Recipe help</option>
+          <option>Wholesale or gifting</option>
+          <option>Share a review</option>
+          <option>Other</option>
+        </select></div>
+      <div class="field" id="order-field"><label for="c-order">Amazon order number <span class="muted">(optional)</span></label><input id="c-order" name="order" inputmode="numeric" placeholder="123-4567890-1234567" maxlength="30"><small>Helps us find your order faster for missing or damaged items.</small></div>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="6" required maxlength="4000"></textarea></div>
+      <div class="field check" id="consent-field" hidden><label><input type="checkbox" name="consent" value="yes"> You may show my first name and review on thewhiskify.com.</label></div>
+      <div class="hp" aria-hidden="true"><label for="c-web">Leave this empty</label><input id="c-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="t" id="c-t" value="0">
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <aside class="contact-side">
+      <h2>Quick answers</h2>
+      <ul class="ticks">
+        <li><a href="{{ u('recipes/') }}">All infusion recipes</a>, with grams and days</li>
+        <li><a href="{{ u('how-it-works/') }}">How to use the kit</a>, step by step</li>
+        <li><a href="{{ u('how-it-works/') }}#faq">FAQ</a>: which whiskey, how long, cleaning</li>
+        <li><a href="{{ u('flavors/') }}">What each ingredient does</a></li>
+      </ul>
+      <p class="muted">Bought on Amazon? You can also reach us through your Amazon order page under "Contact seller".</p>
+    </aside>
+  </div>
+</section>
+{% endblock %}

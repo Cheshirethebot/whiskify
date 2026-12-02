@@ -1,0 +1,809 @@
+[
+  {
+    "slug": "rusty-old-fashioned",
+    "name": "Rusty Old Fashioned",
+    "intro": "Oak and orange: the kit's take on the most classic whiskey cocktail. Vanilla and toast from the wood, bright zest from the peel.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "oak",
+        4
+      ],
+      [
+        "orange-peel",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      10
+    ],
+    "flavors": [
+      "oaky",
+      "citrus"
+    ],
+    "base": "Bourbon or a smooth blended whiskey",
+    "glass": "rocks",
+    "serve_name": "Old Fashioned",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 tsp (5 ml)",
+        "rich simple syrup or demerara syrup"
+      ],
+      [
+        "2 dashes",
+        "Angostura bitters"
+      ],
+      [
+        "1 dash",
+        "orange bitters (optional)"
+      ]
+    ],
+    "method": [
+      "Add syrup and bitters to a mixing glass.",
+      "Pour in the infused whiskey, fill with ice and stir for about 30 seconds.",
+      "Strain over one large ice cube in a rocks glass.",
+      "Squeeze an orange twist over the top and drop it in."
+    ],
+    "garnish": "Orange twist"
+  },
+  {
+    "slug": "peach-apple-whiskey-smash",
+    "name": "Peach & Apple Whiskey Smash",
+    "intro": "Stone fruit and orchard apple with a soft hint of smoke. Built for crushed ice on a warm evening.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "peach-wood",
+        4
+      ],
+      [
+        "dried-apple",
+        3
+      ]
+    ],
+    "days": [
+      2,
+      8
+    ],
+    "flavors": [
+      "fruity"
+    ],
+    "base": "Bourbon or a light Irish whiskey",
+    "glass": "rocks",
+    "serve_name": "Whiskey Smash",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "3/4 oz (22 ml)",
+        "simple syrup"
+      ],
+      [
+        "1/2",
+        "lemon, cut in wedges"
+      ],
+      [
+        "6-8",
+        "mint leaves"
+      ]
+    ],
+    "method": [
+      "Muddle the lemon wedges in a shaker to release the juice.",
+      "Add the mint and press gently, just to bruise it.",
+      "Add whiskey, syrup and ice, then shake hard for 10 seconds.",
+      "Double-strain into a rocks glass and top with crushed ice."
+    ],
+    "garnish": "Mint sprig and a thin apple slice"
+  },
+  {
+    "slug": "cherry-old-fashioned",
+    "name": "Cherry Old Fashioned",
+    "intro": "Cherry wood, cherry stones and orange peel. Softer and rounder than the classic, with almond on the nose.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "cherry-wood",
+        4
+      ],
+      [
+        "orange-peel",
+        2
+      ],
+      [
+        "cherry-stones",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      10
+    ],
+    "flavors": [
+      "fruity",
+      "citrus",
+      "nutty"
+    ],
+    "base": "Bourbon or rye",
+    "glass": "rocks",
+    "serve_name": "Old Fashioned",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 tsp (5 ml)",
+        "rich simple syrup"
+      ],
+      [
+        "2 dashes",
+        "Angostura bitters"
+      ]
+    ],
+    "method": [
+      "Add syrup and bitters to a mixing glass.",
+      "Pour in the infused whiskey, fill with ice and stir for about 30 seconds.",
+      "Strain over one large ice cube in a rocks glass.",
+      "Express an orange twist over the top and add a cherry."
+    ],
+    "garnish": "Orange twist and a cocktail cherry"
+  },
+  {
+    "slug": "cinnamon-pecan-whiskey-smash",
+    "name": "Cinnamon Pecan Whiskey Smash",
+    "intro": "Nutty pecan and warm cinnamon: a cosy, autumn-spiced smash. Cinnamon works fast, so start tasting on day 2.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "pecan-wood",
+        4
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      5
+    ],
+    "flavors": [
+      "nutty",
+      "spicy"
+    ],
+    "base": "Bourbon",
+    "glass": "rocks",
+    "serve_name": "Whiskey Smash",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1/2 oz (15 ml)",
+        "maple syrup"
+      ],
+      [
+        "1/2",
+        "lemon, cut in wedges"
+      ],
+      [
+        "4-6",
+        "mint leaves (optional)"
+      ]
+    ],
+    "method": [
+      "Muddle the lemon wedges in a shaker.",
+      "Add mint if using and press gently.",
+      "Add whiskey, maple syrup and ice, then shake hard for 10 seconds.",
+      "Double-strain into a rocks glass over crushed ice."
+    ],
+    "garnish": "A cinnamon stick"
+  },
+  {
+    "slug": "cinnamon-apple-pie",
+    "name": "Cinnamon Apple Pie",
+    "intro": "Baked apple and cinnamon in a glass. The quickest recipe in the kit: often ready after a single day.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "cinnamon",
+        2
+      ],
+      [
+        "dried-apple",
+        2
+      ]
+    ],
+    "days": [
+      1,
+      4
+    ],
+    "flavors": [
+      "fruity",
+      "spicy"
+    ],
+    "base": "Bourbon or Canadian whisky",
+    "glass": "highball",
+    "serve_name": "Apple Pie Highball",
+    "serve": [
+      [
+        "1 1/2 oz (45 ml)",
+        "infused whiskey"
+      ],
+      [
+        "4 oz (120 ml)",
+        "cloudy apple juice or cider"
+      ],
+      [
+        "1 squeeze",
+        "fresh lemon"
+      ]
+    ],
+    "method": [
+      "Fill a highball glass with ice.",
+      "Add the infused whiskey and lemon, then top with apple juice or cider.",
+      "Stir gently once.",
+      "In winter, warm the cider instead and serve in a mug without ice."
+    ],
+    "garnish": "An apple slice on top"
+  },
+  {
+    "slug": "cinnamon-bourbon-cherry",
+    "name": "Cinnamon Bourbon Cherry",
+    "intro": "Cherry wood and cherry stones warmed with cinnamon. Rich, sweet-spiced and made for slow sipping.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "cherry-wood",
+        4
+      ],
+      [
+        "cinnamon",
+        2
+      ],
+      [
+        "cherry-stones",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      5
+    ],
+    "flavors": [
+      "fruity",
+      "spicy",
+      "nutty"
+    ],
+    "base": "Bourbon",
+    "glass": "rocks",
+    "serve_name": "On the rocks",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 bar spoon",
+        "syrup from a jar of cocktail cherries"
+      ],
+      [
+        "1 dash",
+        "Angostura bitters"
+      ]
+    ],
+    "method": [
+      "Put one large ice cube in a rocks glass.",
+      "Add the cherry syrup and bitters.",
+      "Pour over the infused whiskey and stir briefly."
+    ],
+    "garnish": "A lot of cherries"
+  },
+  {
+    "slug": "pecan-bourbon-old-fashioned",
+    "name": "Pecan Bourbon Old Fashioned",
+    "intro": "Pecan wood and orange peel: nutty, smooth and a shade darker. A fireside Old Fashioned.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "pecan-wood",
+        4
+      ],
+      [
+        "orange-peel",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      10
+    ],
+    "flavors": [
+      "nutty",
+      "citrus"
+    ],
+    "base": "Bourbon",
+    "glass": "rocks",
+    "serve_name": "Old Fashioned",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 tsp (5 ml)",
+        "maple syrup"
+      ],
+      [
+        "2 dashes",
+        "Angostura bitters"
+      ],
+      [
+        "1 dash",
+        "orange bitters (optional)"
+      ]
+    ],
+    "method": [
+      "Add maple syrup and bitters to a mixing glass.",
+      "Pour in the infused whiskey, fill with ice and stir for about 30 seconds.",
+      "Strain over one large ice cube in a rocks glass.",
+      "Express an orange twist over the top."
+    ],
+    "garnish": "Orange twist and a pecan nut"
+  },
+  {
+    "slug": "frosted-cloudy-apple",
+    "name": "Frosted Cloudy Apple",
+    "intro": "Oak and dried apple, shaken with apple juice and lemon over crushed ice. Fresh, frosty and dangerously easy.",
+    "in_guide": true,
+    "infusion": [
+      [
+        "oak",
+        4
+      ],
+      [
+        "dried-apple",
+        3
+      ]
+    ],
+    "days": [
+      2,
+      10
+    ],
+    "flavors": [
+      "oaky",
+      "fruity"
+    ],
+    "base": "Bourbon or blended Scotch",
+    "glass": "rocks",
+    "serve_name": "Crushed-ice sour",
+    "serve": [
+      [
+        "1 1/2 oz (45 ml)",
+        "infused whiskey"
+      ],
+      [
+        "2 oz (60 ml)",
+        "cloudy apple juice"
+      ],
+      [
+        "1/2 oz (15 ml)",
+        "fresh lemon juice"
+      ],
+      [
+        "1/2 oz (15 ml)",
+        "honey syrup (honey and warm water 1:1)"
+      ]
+    ],
+    "method": [
+      "Shake all ingredients hard with ice for 10 seconds.",
+      "Strain into a rocks glass filled with crushed ice.",
+      "Top with more crushed ice."
+    ],
+    "garnish": "Thin apple slices"
+  },
+  {
+    "slug": "spiced-orange-toddy",
+    "name": "Spiced Orange Toddy",
+    "intro": "Orange peel and cinnamon for the coldest nights. A quick infusion that turns into a warming hot toddy.",
+    "infusion": [
+      [
+        "orange-peel",
+        2
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "days": [
+      1,
+      4
+    ],
+    "flavors": [
+      "citrus",
+      "spicy"
+    ],
+    "base": "Bourbon or blended Scotch",
+    "glass": "mug",
+    "serve_name": "Hot Toddy",
+    "serve": [
+      [
+        "1 1/2 oz (45 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 tbsp (15 ml)",
+        "honey"
+      ],
+      [
+        "1/4 oz (8 ml)",
+        "fresh lemon juice"
+      ],
+      [
+        "4 oz (120 ml)",
+        "hot water, not boiling"
+      ]
+    ],
+    "method": [
+      "Warm a heatproof glass or mug with hot water, then empty it.",
+      "Stir the honey and lemon juice together in the mug.",
+      "Add the infused whiskey and top with hot water.",
+      "Stir until the honey dissolves."
+    ],
+    "garnish": "A lemon wheel and a cinnamon stick",
+    "in_guide": false
+  },
+  {
+    "slug": "peach-pecan-old-fashioned",
+    "name": "Peach & Pecan Old Fashioned",
+    "intro": "Soft stone fruit meets nutty pecan. A mellow, honeyed Old Fashioned for people who find the classic too sharp.",
+    "infusion": [
+      [
+        "peach-wood",
+        3
+      ],
+      [
+        "pecan-wood",
+        3
+      ]
+    ],
+    "days": [
+      3,
+      8
+    ],
+    "flavors": [
+      "fruity",
+      "nutty"
+    ],
+    "base": "Bourbon",
+    "glass": "rocks",
+    "serve_name": "Old Fashioned",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 tsp (5 ml)",
+        "honey syrup (honey and warm water 1:1)"
+      ],
+      [
+        "2 dashes",
+        "Angostura bitters"
+      ]
+    ],
+    "method": [
+      "Add honey syrup and bitters to a mixing glass.",
+      "Pour in the infused whiskey, fill with ice and stir for about 30 seconds.",
+      "Strain over one large ice cube in a rocks glass."
+    ],
+    "garnish": "A thin peach slice or an orange twist",
+    "in_guide": false
+  },
+  {
+    "slug": "cherry-almond-sour",
+    "name": "Cherry Almond Sour",
+    "intro": "Cherry wood for soft fruit, cherry stones for marzipan. Shaken into a silky whiskey sour.",
+    "infusion": [
+      [
+        "cherry-wood",
+        4
+      ],
+      [
+        "cherry-stones",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      8
+    ],
+    "flavors": [
+      "fruity",
+      "nutty"
+    ],
+    "base": "Bourbon",
+    "glass": "coupe",
+    "serve_name": "Whiskey Sour",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "3/4 oz (22 ml)",
+        "fresh lemon juice"
+      ],
+      [
+        "1/2 oz (15 ml)",
+        "simple syrup"
+      ],
+      [
+        "1",
+        "egg white or 3/4 oz aquafaba (optional, for foam)"
+      ]
+    ],
+    "method": [
+      "Shake everything without ice for 10 seconds if using egg white.",
+      "Add ice and shake hard for another 10 seconds.",
+      "Strain into a chilled coupe or over fresh ice."
+    ],
+    "garnish": "A cocktail cherry, and a few drops of bitters on the foam",
+    "in_guide": false
+  },
+  {
+    "slug": "smoky-apple-highball",
+    "name": "Smoky Apple Highball",
+    "intro": "Pecan wood's gentle smoke with baked apple. Long, fizzy and easy to drink.",
+    "infusion": [
+      [
+        "pecan-wood",
+        4
+      ],
+      [
+        "dried-apple",
+        3
+      ]
+    ],
+    "days": [
+      2,
+      7
+    ],
+    "flavors": [
+      "nutty",
+      "fruity"
+    ],
+    "base": "Bourbon or Canadian whisky",
+    "glass": "highball",
+    "serve_name": "Highball",
+    "serve": [
+      [
+        "1 1/2 oz (45 ml)",
+        "infused whiskey"
+      ],
+      [
+        "4 oz (120 ml)",
+        "ginger ale, chilled"
+      ],
+      [
+        "1 squeeze",
+        "fresh lime"
+      ]
+    ],
+    "method": [
+      "Fill a highball glass with ice.",
+      "Add the infused whiskey and the lime.",
+      "Top with ginger ale and stir once, gently."
+    ],
+    "garnish": "An apple fan or a lime wedge",
+    "in_guide": false
+  },
+  {
+    "slug": "oak-and-cherry-manhattan",
+    "name": "Oak & Cherry Manhattan",
+    "intro": "Oak for structure, cherry wood and stones for a rounded, almond-cherry finish. Built for a Manhattan.",
+    "infusion": [
+      [
+        "oak",
+        3
+      ],
+      [
+        "cherry-wood",
+        2
+      ],
+      [
+        "cherry-stones",
+        2
+      ]
+    ],
+    "days": [
+      3,
+      10
+    ],
+    "flavors": [
+      "oaky",
+      "fruity",
+      "nutty"
+    ],
+    "base": "Rye or high-rye bourbon",
+    "glass": "coupe",
+    "serve_name": "Manhattan",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 oz (30 ml)",
+        "sweet vermouth"
+      ],
+      [
+        "2 dashes",
+        "Angostura bitters"
+      ]
+    ],
+    "method": [
+      "Add all ingredients to a mixing glass.",
+      "Fill with ice and stir for about 30 seconds.",
+      "Strain into a chilled coupe."
+    ],
+    "garnish": "A cocktail cherry",
+    "in_guide": false
+  },
+  {
+    "slug": "winter-spice-old-fashioned",
+    "name": "Winter Spice Old Fashioned",
+    "intro": "The Rusty Old Fashioned with a pinch of cinnamon. Holiday-warm, but still whiskey-forward.",
+    "infusion": [
+      [
+        "oak",
+        4
+      ],
+      [
+        "orange-peel",
+        2
+      ],
+      [
+        "cinnamon",
+        1
+      ]
+    ],
+    "days": [
+      2,
+      5
+    ],
+    "flavors": [
+      "oaky",
+      "citrus",
+      "spicy"
+    ],
+    "base": "Bourbon",
+    "glass": "rocks",
+    "serve_name": "Old Fashioned",
+    "serve": [
+      [
+        "2 oz (60 ml)",
+        "infused whiskey"
+      ],
+      [
+        "1 tsp (5 ml)",
+        "demerara or maple syrup"
+      ],
+      [
+        "2 dashes",
+        "Angostura bitters"
+      ]
+    ],
+    "method": [
+      "Add syrup and bitters to a mixing glass.",
+      "Pour in the infused whiskey, fill with ice and stir for about 30 seconds.",
+      "Strain over one large ice cube in a rocks glass.",
+      "Express an orange twist over the top."
+    ],
+    "garnish": "Orange twist and a cinnamon stick",
+    "in_guide": false
+  },
+  {
+    "slug": "peach-orange-highball",
+    "name": "Peach & Orange Highball",
+    "intro": "Peach wood and orange peel, lengthened with soda. Bright, light and made for summer afternoons.",
+    "infusion": [
+      [
+        "peach-wood",
+        4
+      ],
+      [
+        "orange-peel",
+        2
+      ]
+    ],
+    "days": [
+      2,
+      8
+    ],
+    "flavors": [
+      "fruity",
+      "citrus"
+    ],
+    "base": "Irish whiskey or a light bourbon",
+    "glass": "highball",
+    "serve_name": "Highball",
+    "serve": [
+      [
+        "1 1/2 oz (45 ml)",
+        "infused whiskey"
+      ],
+      [
+        "4 oz (120 ml)",
+        "soda water, chilled"
+      ],
+      [
+        "1/4 oz (8 ml)",
+        "simple syrup (optional)"
+      ]
+    ],
+    "method": [
+      "Fill a highball glass with ice.",
+      "Add the infused whiskey and syrup if using.",
+      "Top with soda water and stir once, gently."
+    ],
+    "garnish": "An orange slice",
+    "in_guide": false
+  },
+  {
+    "slug": "cherry-cinnamon-cola",
+    "name": "Cherry Cinnamon Cola",
+    "intro": "Cherry wood with a touch of cinnamon, poured long with cola. A grown-up cherry cola in a day or two.",
+    "infusion": [
+      [
+        "cherry-wood",
+        4
+      ],
+      [
+        "cinnamon",
+        1
+      ]
+    ],
+    "days": [
+      1,
+      4
+    ],
+    "flavors": [
+      "fruity",
+      "spicy"
+    ],
+    "base": "Bourbon or Tennessee whiskey",
+    "glass": "highball",
+    "serve_name": "Whiskey & Cola",
+    "serve": [
+      [
+        "1 1/2 oz (45 ml)",
+        "infused whiskey"
+      ],
+      [
+        "4 oz (120 ml)",
+        "cola, chilled"
+      ],
+      [
+        "1 squeeze",
+        "fresh lime"
+      ]
+    ],
+    "method": [
+      "Fill a highball glass with ice.",
+      "Add the infused whiskey and lime.",
+      "Top with cola and stir once."
+    ],
+    "garnish": "A lime wedge and a cocktail cherry",
+    "in_guide": false
+  }
+]

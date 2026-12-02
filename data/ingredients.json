@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "oak",
+    "name": "Oak wood chips",
+    "short": "Oak",
+    "strength": "Medium",
+    "notes": ["vanilla", "caramel", "toast"],
+    "flavor": "oaky",
+    "summary": "The classic barrel note. Rounds off harsh edges and adds vanilla, caramel and a toasty dryness.",
+    "detail": "Whiskey soaks into the pores of the oak and pulls out tannins, lignins and vanillins. The longer it sits, the deeper the vanilla and toast, and the drier the finish. A safe first choice if you are new to infusing.",
+    "pairs": ["orange-peel", "dried-apple", "cherry-stones"]
+  },
+  {
+    "slug": "cherry-wood",
+    "name": "Cherry wood chips",
+    "short": "Cherry wood",
+    "strength": "Gentle",
+    "notes": ["red fruit", "soft sweetness", "smooth"],
+    "flavor": "fruity",
+    "summary": "A gentler wood than oak. Soft fruit, light sweetness and a rounder, smoother feel in the mouth.",
+    "detail": "Cherry wood is more delicate than oak, so it suits longer infusions without turning bitter. It softens the texture of the whiskey and brings subtle red-fruit sweetness.",
+    "pairs": ["cherry-stones", "orange-peel", "cinnamon"]
+  },
+  {
+    "slug": "peach-wood",
+    "name": "Peach wood chips",
+    "short": "Peach wood",
+    "strength": "Gentle",
+    "notes": ["stone fruit", "honey", "light smoke"],
+    "flavor": "fruity",
+    "summary": "Light sweetness and stone-fruit notes with a soft, smoky hint. Unusual and easy to like.",
+    "detail": "Peach wood is rarely used in barrels, which is exactly why it is fun: it gives a gentle fruitiness and a whisper of smoke without hiding the whiskey underneath.",
+    "pairs": ["dried-apple", "orange-peel"]
+  },
+  {
+    "slug": "pecan-wood",
+    "name": "Pecan wood chips",
+    "short": "Pecan wood",
+    "strength": "Medium",
+    "notes": ["nutty", "vanilla", "light smoke"],
+    "flavor": "nutty",
+    "summary": "Nutty, gently sweet and lightly smoky, with a hint of vanilla and a richer amber color.",
+    "detail": "Pecan wood adds tannins and natural oils that make the whiskey feel fuller and smoother. Its tannins also darken the color towards a deep amber.",
+    "pairs": ["cinnamon", "orange-peel"]
+  },
+  {
+    "slug": "cinnamon",
+    "name": "Cinnamon",
+    "short": "Cinnamon",
+    "strength": "Bold",
+    "notes": ["warm spice", "sweetness", "color"],
+    "flavor": "spicy",
+    "summary": "Warm, sweet spice that works fast. Go easy and taste early: a little goes a long way.",
+    "detail": "Cinnamon is the strongest ingredient in the kit. It adds warmth, sweetness and color within a day or two, so recipes with cinnamon have the shortest infusion times. Taste daily.",
+    "pairs": ["dried-apple", "pecan-wood", "cherry-wood"]
+  },
+  {
+    "slug": "dried-apple",
+    "name": "Dried apple",
+    "short": "Apple",
+    "strength": "Medium",
+    "notes": ["baked apple", "caramel", "tang"],
+    "flavor": "fruity",
+    "summary": "Sweet and tangy baked-apple flavor with a touch of caramel and spice.",
+    "detail": "Dried apple gives the whiskey a distinctive orchard character: sweet, slightly tart, with caramel and baking-spice notes. Lovely with oak or cinnamon.",
+    "pairs": ["cinnamon", "oak", "peach-wood"]
+  },
+  {
+    "slug": "orange-peel",
+    "name": "Orange peel",
+    "short": "Orange peel",
+    "strength": "Medium",
+    "notes": ["zest", "bittersweet", "floral spice"],
+    "flavor": "citrus",
+    "summary": "Bright, zesty citrus with a bittersweet edge and a light floral spice.",
+    "detail": "Orange peel carries limonene and linalool, which give a fresh citrus aroma and a mild floral spiciness. It is the backbone of every Old Fashioned in the kit.",
+    "pairs": ["oak", "pecan-wood", "cherry-wood"]
+  },
+  {
+    "slug": "cherry-stones",
+    "name": "Cherry stones",
+    "short": "Cherry stones",
+    "strength": "Medium",
+    "notes": ["almond", "marzipan", "cherry"],
+    "flavor": "nutty",
+    "summary": "Soft almond and marzipan notes with a hint of cherry. Use them whole, never crushed.",
+    "detail": "Cherry stones give a softer, slightly sweet and nutty character, with almond and cherry on the nose. Always use the amounts in the recipes and keep the stones whole: do not crack or grind them.",
+    "pairs": ["cherry-wood", "cinnamon", "oak"]
+  }
+]
